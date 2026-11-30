@@ -1,0 +1,6 @@
+{
+  "name": "GOKU Studio",
+  "description": "Android client and adapter console for the GOKU AI Movie Studio Video Generation backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

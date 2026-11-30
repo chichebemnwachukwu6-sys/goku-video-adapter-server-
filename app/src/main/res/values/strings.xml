@@ -1,0 +1,66 @@
+<resources>
+    <string name="app_name">GOKU Studio</string>
+    <string name="studio_tagline">AI Movie Studio Video Adapter</string>
+
+    <string name="nav_compose">Compose</string>
+    <string name="nav_jobs">Queue</string>
+    <string name="nav_server">Server</string>
+
+    <string name="status_connected">Adapter Online</string>
+    <string name="status_checking">Probing Server…</string>
+    <string name="status_disconnected">No Server Linked</string>
+    <string name="status_error">Adapter Unreachable</string>
+
+    <string name="compose_hero_title">Scene Director</string>
+    <string name="compose_hero_subtitle">Compose video generation requests and dispatch them to your GOKU adapter backend.</string>
+    <string name="compose_prompt_label">Scene Prompt</string>
+    <string name="compose_prompt_placeholder">Describe camera movement, lighting, subject, and cinematic mood…</string>
+    <string name="compose_negative_prompt_label">Negative Prompt (Optional)</string>
+    <string name="compose_negative_prompt_placeholder">Elements to avoid, e.g. motion blur, watermark, flicker</string>
+    <string name="compose_section_profile">Adapter Model Profile</string>
+    <string name="compose_section_framing">Framing &amp; Render Specs</string>
+    <string name="compose_aspect_ratio">Aspect Ratio</string>
+    <string name="compose_duration">Duration</string>
+    <string name="compose_fps">Frame Rate</string>
+    <string name="compose_resolution">Resolution</string>
+    <string name="compose_seed_label">Seed (Optional)</string>
+    <string name="compose_seed_placeholder">Random if empty</string>
+    <string name="compose_payload_title">Adapter Request Payload</string>
+    <string name="compose_copy_payload">Copy JSON</string>
+    <string name="compose_dispatch_button">Dispatch Generation Job</string>
+    <string name="compose_dispatching">Dispatching…</string>
+    <string name="compose_setup_required_title">Adapter Server Not Configured</string>
+    <string name="compose_setup_required_body">Configure a reachable GOKU Video Adapter Server URL in the Server tab before dispatching live render jobs.</string>
+    <string name="compose_open_server_setup">Configure Server</string>
+
+    <string name="jobs_title">Render Queue</string>
+    <string name="jobs_subtitle">Live adapter responses and tracked generation jobs</string>
+    <string name="jobs_empty_title">No Jobs Dispatched Yet</string>
+    <string name="jobs_empty_body">Submit a scene prompt from Compose once your GOKU adapter backend is connected. Submitted requests, HTTP status codes, and returned video URLs appear here.</string>
+    <string name="jobs_refresh">Poll Status</string>
+    <string name="jobs_copy_response">Copy Log</string>
+    <string name="jobs_copy_url">Copy Output URL</string>
+    <string name="jobs_delete">Remove</string>
+    <string name="jobs_clear_all">Clear History</string>
+
+    <string name="server_title">Adapter Server</string>
+    <string name="server_subtitle">Connect your GOKU AI Movie Studio backend endpoint</string>
+    <string name="server_base_url_label">Server Base URL</string>
+    <string name="server_base_url_placeholder">https://your-goku-adapter.example.com</string>
+    <string name="server_token_label">Bearer Token (Optional)</string>
+    <string name="server_token_placeholder">Entered securely at runtime</string>
+    <string name="server_health_path_label">Health Endpoint Path</string>
+    <string name="server_generate_path_label">Generation Endpoint Path</string>
+    <string name="server_status_path_label">Job Status Path Template</string>
+    <string name="server_save_button">Save Configuration</string>
+    <string name="server_test_button">Test Health Check</string>
+    <string name="server_repo_notice_title">Imported Repository Notice</string>
+    <string name="server_repo_notice_body">Source repository chichebemnwachukwu6-sys/goku-video-adapter-server- contained only README.md ("GOKU AI Movie Studio Video Generation backend"). Point Base URL to your running adapter service to execute live health checks and video job requests.</string>
+    <string name="server_diagnostics_title">Health Check Diagnostics</string>
+
+    <string name="cd_studio_banner">GOKU Studio cinema production banner</string>
+    <string name="cd_clear_prompt">Clear prompt</string>
+    <string name="cd_toggle_token">Toggle token visibility</string>
+    <string name="cd_copy_json">Copy JSON payload</string>
+    <string name="cd_expand_payload">Toggle payload preview</string>
+</resources>
